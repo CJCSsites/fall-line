@@ -20,6 +20,8 @@ To get a public link with GitHub Pages: open the repository's **Settings**, then
 | Q | Switch around | |
 | L | Get in a lift line | |
 | C / M / P | Camera / map / pause | |
+| Drag the mouse | Move the view. It stays where you leave it, for each camera | |
+| V or double-click | Put the view back to normal | |
 | F / R | Bail / restart | |
 
 Tricks only turn while you hold the key, so let go when you are lined up to land.
